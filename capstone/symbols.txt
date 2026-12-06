@@ -1,0 +1,12 @@
+# Hack Assembler Symbol Table (K = 69, K mod 3 = 0)
+
+[Labels (ROM addresses)]
+LOOP = 0
+SET_BLACK = 8
+INIT_DRAW = 10
+DRAW_ROW = 18
+
+[Variables (RAM addresses)]
+color = 16
+addr = 17
+rows = 18
